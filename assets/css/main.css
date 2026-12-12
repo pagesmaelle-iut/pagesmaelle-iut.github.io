@@ -2356,12 +2356,35 @@ html:focus-within {
     display: block;
     margin: 0 auto 20px;
 }
+/* Images des vignettes du portfolio */
+.portfolio .box.style2 > a.image.featured {
+    position: static !important;
+    display: block;
+    width: 100% !important;
+    height: 190px;
+    left: auto !important;
+    top: auto !important;
+    margin: 0 0 25px 0 !important;
+    padding: 0;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.portfolio .box.style2 > a.image.featured img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+}
 /* ===== Projet phare (fin du portfolio) ===== */
 
 /* Bloc centré sous les cartes */
 .projet-phare {
     max-width: 800px;
-    margin: 60px auto 0;
+    margin: 60px auto 50px;
     text-align: center;
 }
 
@@ -2369,7 +2392,7 @@ html:focus-within {
 .projet-phare img {
     display: block;
     width: 66%;
-    margin: 0 auto 25px;
+    margin: 0 auto 12px;
     border-radius: 12px;
     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
     transition: transform 0.3s ease;
@@ -2386,7 +2409,8 @@ html:focus-within {
 
 .projet-phare h4 {
     color: #3e3e3e;
-    margin-bottom: 0.75em;
+    margin-top: 0;
+    margin-bottom: 0.5em;
 }
 
 /* Texte de description */
