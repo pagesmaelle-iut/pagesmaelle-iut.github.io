@@ -2369,7 +2369,9 @@ html:focus-within {
     overflow: hidden;
     flex-shrink: 0;
 }
-
+.projet-phare a:hover {
+    color: #b3124f !important;
+}
 .portfolio .box.style2 > a.image.featured img {
     display: block;
     width: 100% !important;
@@ -2389,8 +2391,4 @@ html:focus-within {
 }
 .projet-phare a {
     color: #e51968;
-}
-
-.projet-phare a:hover {
-    color: #b3124f !important;
 }
