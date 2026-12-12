@@ -2387,3 +2387,10 @@ html:focus-within {
     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
     transition: transform 0.3s ease;
 }
+.projet-phare a {
+    color: #e51968;
+}
+
+.projet-phare a:hover {
+    color: #b3124f !important;
+}
