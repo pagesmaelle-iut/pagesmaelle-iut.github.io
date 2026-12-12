@@ -2380,28 +2380,11 @@ html:focus-within {
     margin: 0;
 }
 /* Projet phare en fin de portfolio */
-.projet-phare {
-    max-width: 800px;
-    margin: 60px auto 0;
-    text-align: center;
-}
-
 .projet-phare img {
     display: block;
-    width: 80%;
+    width: 66%;
+    margin: 0 auto;
     border-radius: 12px;
     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
     transition: transform 0.3s ease;
-}
-
-.projet-phare img:hover {
-    transform: scale(1.02);
-}
-
-.projet-phare h3 {
-    margin-top: 1.2em;
-}
-
-.projet-phare p {
-    text-align: justify;
 }
